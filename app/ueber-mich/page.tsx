@@ -19,7 +19,7 @@ export default function UeberMichPage() {
 
       <Reveal delay={0.05}>
         <VitaBlock title="Medizinstudium">
-          <VitaItem years="2001 – 2007">
+          <VitaItem years="2001-2007">
             Universitätsklinikum Craiova, Rumänien
           </VitaItem>
           <VitaItem years="2007">
@@ -32,11 +32,11 @@ export default function UeberMichPage() {
         </VitaBlock>
 
         <VitaBlock title="Facharztausbildung">
-          <VitaItem years="2008 – 2010">
+          <VitaItem years="2008-2010">
             Innere Medizin und Kardiologie, Universitätsklinikum Craiova,
             Rumänien
           </VitaItem>
-          <VitaItem years="2010 – 2014">
+          <VitaItem years="2010-2014">
             Innere Medizin und Kardiologie, Marienhaus Klinikum Saarlouis
             (Chefarzt: Dr. med. Walter Blank)
           </VitaItem>
@@ -57,7 +57,7 @@ export default function UeberMichPage() {
         </VitaBlock>
 
         <VitaBlock title="Klinische Tätigkeit als Fachärztin">
-          <VitaItem years="2014 – 2019">
+          <VitaItem years="2014-2019">
             Kardiologie, Medizinische Klinik I, Kardiologie und
             Angiologie, SHG-Kliniken Völklingen
             <ul className="mt-2 space-y-1 text-[15px] text-ink/80">
@@ -71,7 +71,7 @@ export default function UeberMichPage() {
         </VitaBlock>
 
         <VitaBlock title="Ambulante Tätigkeit">
-          <VitaItem years="2019 – 2026">
+          <VitaItem years="2019-2026">
             Ärztliche Leiterin, Kardiologie und Angiologie, MVZ SHG
             Saarbrücken GmbH
           </VitaItem>

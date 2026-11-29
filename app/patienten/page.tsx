@@ -11,7 +11,7 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: `Für Patienten | ${site.brand}`,
   description:
-    "Informationen für Privatpatienten und Selbstzahlerinnen und Selbstzahler. Vorbereitung auf den Termin, Abrechnung nach GOÄ, Aktuelles zu Öffnungszeiten und Medikamente.",
+    "Informationen für Privatpatienten und Selbstzahlerinnen und Selbstzahler. Vorbereitung auf den Termin, Abrechnung nach GOÄ und Medikamente.",
 };
 
 const groups = [
@@ -46,24 +46,6 @@ const prep = [
     kicker: "03",
     title: "Nach dem Termin",
     body: "Sie erhalten einen schriftlichen Befund. Bei Bedarf koordinieren wir Nachfolgetermine oder die Abstimmung mit Ihrem Hausarzt.",
-  },
-];
-
-const news = [
-  {
-    date: "[Datum]",
-    title: "Öffnungszeiten und Urlaub",
-    body: "Aktuelle Öffnungszeiten und geplante Abwesenheiten werden hier bekannt gegeben und ergänzt, wenn der Praxisbetrieb offiziell startet.",
-  },
-  {
-    date: "[Datum]",
-    title: "Kurzfristige Termine",
-    body: "Für dringende kardiologische Fragestellungen halten wir tageweise Puffer frei. Bitte telefonisch anfragen.",
-  },
-  {
-    date: "[Datum]",
-    title: "Vertretung",
-    body: "Während geplanter Abwesenheiten informieren wir über die kardiologische Vertretung in wohnortnaher Umgebung.",
   },
 ];
 
@@ -197,50 +179,6 @@ export default function PatientenPage() {
             </p>
           </div>
         </Reveal>
-      </section>
-
-      <section className="border-t border-line bg-white/[0.62]">
-        <div className="container-shell max-w-[1440px] py-[80px] md:py-[112px] px-4">
-          <div className="grid gap-12 md:grid-cols-2 items-start">
-            <Reveal>
-              <div>
-                <div className="kicker mb-3">Aktuelles</div>
-                <h2 className="font-display leading-[1.05] text-[clamp(33px,4vw,57px)] tracking-[-0.015em] title-rule">
-                  Öffnungszeiten<br />
-                  <span className="italic text-muted">und Abwesenheiten.</span>
-                </h2>
-                <p className="text-muted text-[16px] md:text-[18px] leading-[1.75] mt-8 max-w-[520px]">
-                  Hier veröffentlichen wir kurzfristige Änderungen der
-                  Öffnungszeiten, geplante Urlaubszeiten und die zuständigen
-                  Vertretungen.
-                </p>
-                <Link
-                  href="/aktuelles"
-                  className="mt-8 inline-flex items-center gap-2 text-[12px] tracking-[0.18em] uppercase font-extrabold text-ink hover:text-gold transition-colors"
-                >
-                  Zum vollständigen Feed
-                  <span aria-hidden>→</span>
-                </Link>
-              </div>
-            </Reveal>
-
-            <Reveal delay={0.1}>
-              <ul className="rounded-[22px] border border-line bg-white/70 divide-y divide-line overflow-hidden">
-                {news.map((n) => (
-                  <li key={n.title} className="p-6 md:p-7">
-                    <div className="text-[12px] tracking-[0.18em] uppercase font-extrabold text-gold mb-2">
-                      {n.date}
-                    </div>
-                    <div className="font-display text-[20px] leading-[1.3] mb-1.5">
-                      {n.title}
-                    </div>
-                    <p className="text-muted text-[15px] leading-[1.7]">{n.body}</p>
-                  </li>
-                ))}
-              </ul>
-            </Reveal>
-          </div>
-        </div>
       </section>
 
       <section className="container-shell max-w-[1440px] py-[80px] md:py-[112px] px-4">

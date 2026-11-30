@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function KardioCheckupPage() {
   return (
     <PageHero
-      eyebrow="Direkt buchbar"
+      eyebrow="Information"
       kicker="Kardiologischer Check-up"
       chapter="07"
       title="Kardiologischer Check-up."

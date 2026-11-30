@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function ExecutiveCheckupPage() {
   return (
     <PageHero
-      eyebrow="Direkt buchbar"
+      eyebrow="Information"
       kicker="Executive Check-up"
       chapter="08"
       title="Executive Check-up."

@@ -55,7 +55,6 @@ type Checkup = {
   lead: string;
   listHeading?: string;
   items: string[];
-  cta: string;
 };
 
 const checkups: Checkup[] = [
@@ -71,7 +70,6 @@ const checkups: Checkup[] = [
       "Belastungs-EKG",
       "ärztlicher Befundbericht",
     ],
-    cta: "KARDIO CHECK-UP BUCHEN",
   },
   {
     id: "executive",
@@ -88,7 +86,6 @@ const checkups: Checkup[] = [
       "Abschlussgespräch",
       "ärztlicher Befundbericht",
     ],
-    cta: "EXECUTIVE CHECK-UP BUCHEN",
   },
 ];
 
@@ -218,13 +215,6 @@ function CheckupCard({ data }: { data: Checkup }) {
           </motion.div>
         )}
       </AnimatePresence>
-
-      <a
-        href="#kontakt"
-        className="mt-6 inline-flex items-center justify-center gap-2 min-h-[48px] rounded-full bg-gold text-white px-6 text-[13px] md:text-[12px] font-extrabold tracking-[0.14em] uppercase hover:bg-gold-600 hover:shadow-cardHover transition-all duration-500 ease-editorial"
-      >
-        {data.cta}
-      </a>
     </article>
   );
 }

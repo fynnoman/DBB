@@ -1,15 +1,8 @@
-import Image from "next/image";
 import { Stagger, StaggerItem } from "@/components/Reveal";
 
-const rooms = [
-  {
-    src: "/praxisraum-01.jpg",
-    alt: "Praxisraum DBB Kardio",
-  },
-  {
-    src: "/praxisraum-02.jpg",
-    alt: "Praxisraum DBB Kardio",
-  },
+const placeholders = [
+  { label: "Praxisraum" },
+  { label: "Praxisraum" },
 ];
 
 export default function Praxis() {
@@ -23,22 +16,25 @@ export default function Praxis() {
         </div>
 
         <Stagger className="grid md:grid-cols-2 gap-5 md:gap-6">
-          {rooms.map((room, i) => (
+          {placeholders.map((room, i) => (
             <StaggerItem key={i}>
               <figure className="group relative rounded-[22px] border border-line overflow-hidden bg-white/40 card-lift">
-                <div className="relative aspect-[4/3] w-full overflow-hidden">
-                  <Image
-                    src={room.src}
-                    alt={room.alt}
-                    fill
-                    sizes="(max-width: 768px) 92vw, 46vw"
-                    className="object-cover transition-transform duration-[1200ms] ease-editorial group-hover:scale-[1.04]"
-                  />
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-gold-50/60 via-white/70 to-white">
                   <div
                     aria-hidden
                     className="absolute inset-[10px] rounded-[16px] pointer-events-none"
-                    style={{ boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.18)" }}
+                    style={{ boxShadow: "inset 0 0 0 1px rgba(183,154,98,0.22)" }}
                   />
+                  <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
+                    <span className="kicker text-gold">{room.label}</span>
+                    <p className="mt-3 font-display text-[22px] md:text-[26px] text-ink/80 leading-[1.2]">
+                      Bilder folgen
+                    </p>
+                    <span
+                      aria-hidden
+                      className="mt-5 h-px w-16 bg-gradient-to-r from-transparent via-gold to-transparent"
+                    />
+                  </div>
                 </div>
               </figure>
             </StaggerItem>

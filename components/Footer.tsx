@@ -44,7 +44,7 @@ export default function Footer() {
             <ul className="text-[14px] leading-[1.6] text-muted space-y-3">
               <li>
                 <div className="text-ink/90">Montag bis Freitag</div>
-                <div>8 bis 12 Uhr</div>
+                <div>8 bis 12:30 Uhr</div>
               </li>
               <li>
                 <div className="text-ink/90">

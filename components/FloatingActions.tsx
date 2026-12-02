@@ -35,9 +35,26 @@ export default function FloatingActions() {
   const [panelOpen, setPanelOpen] = useState(false);
   const [reading, setReading] = useState(false);
   const [supported, setSupported] = useState(false);
+  const [atEdge, setAtEdge] = useState(false);
   const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
   const panelRef = useRef<HTMLDivElement | null>(null);
   const toggleRef = useRef<HTMLButtonElement | null>(null);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const onScroll = () => {
+      const y = window.scrollY;
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      setAtEdge(y < 40 || y > h - 40);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, []);
 
   // Hydrate from localStorage
   useEffect(() => {
@@ -253,7 +270,11 @@ export default function FloatingActions() {
             : "Barrierefreiheit öffnen"
         }
         title="Barrierefreiheit"
-        className="w-12 h-12 md:w-14 md:h-14 rounded-full grid place-items-center shadow-booking border border-gold bg-gold text-white hover:bg-gold-600 transition-colors"
+        className={`w-12 h-12 md:w-14 md:h-14 rounded-full grid place-items-center shadow-booking border border-gold bg-gold text-white hover:bg-gold-600 transition-all duration-500 ease-editorial origin-bottom-right ${
+          atEdge && !panelOpen
+            ? "opacity-30 scale-75 hover:opacity-100 hover:scale-100"
+            : "opacity-100"
+        }`}
       >
         <A11yIcon />
       </button>

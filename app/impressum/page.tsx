@@ -15,7 +15,7 @@ export default function ImpressumPage() {
       <div className="mt-10 space-y-8 text-muted leading-[1.7]">
         <div>
           <p className="kicker">Praxis</p>
-          <p className="mt-2 font-display text-[26px] text-ink">
+          <p className="mt-2 text-ink">
             {site.fullName}
           </p>
           <p>{site.descriptor}</p>

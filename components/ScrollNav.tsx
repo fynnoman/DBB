@@ -7,6 +7,7 @@ export default function ScrollNav() {
   const pathname = usePathname();
   const [mode, setMode] = useState<"down" | "up">("down");
   const [visible, setVisible] = useState(false);
+  const [atEdge, setAtEdge] = useState(false);
 
   useEffect(() => {
     const onScroll = () => {
@@ -16,6 +17,7 @@ export default function ScrollNav() {
       if (y < 200) setMode("down");
       else if (y > h - 200) setMode("up");
       else setMode(y < h / 2 ? "down" : "up");
+      setAtEdge(y < 40 || y > h - 40);
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -42,7 +44,11 @@ export default function ScrollNav() {
       onClick={scrollTo}
       aria-label={mode === "down" ? "Nach unten scrollen" : "Nach oben scrollen"}
       title={mode === "down" ? "Nach unten" : "Nach oben"}
-      className="fixed left-4 md:left-6 z-[940] w-12 h-12 md:w-14 md:h-14 rounded-full grid place-items-center shadow-booking border border-gold bg-white text-gold hover:bg-gold hover:text-white transition-colors"
+      className={`fixed left-4 md:left-6 z-[940] w-12 h-12 md:w-14 md:h-14 rounded-full grid place-items-center shadow-booking border border-gold bg-white text-gold hover:bg-gold hover:text-white transition-all duration-500 ease-editorial origin-bottom-left ${
+        atEdge
+          ? "opacity-30 scale-75 hover:opacity-100 hover:scale-100"
+          : "opacity-100"
+      }`}
       style={{ bottom: "calc(env(safe-area-inset-bottom, 0px) + 96px)" }}
     >
       <ArrowIcon direction={mode} />

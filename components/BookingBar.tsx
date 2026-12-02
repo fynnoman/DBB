@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { site } from "@/lib/site";
 
 export default function BookingBar() {
   const [visible, setVisible] = useState(false);
@@ -36,12 +37,15 @@ export default function BookingBar() {
         >
           <MailMark /> E-MAIL
         </button>
-        <button
-          type="button"
+        <a
+          href={site.doctolib}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Termin online über Doctolib buchen"
           className="whitespace-nowrap min-h-[40px] px-4 md:px-5 rounded-full inline-flex items-center text-[12px] md:text-[13px] font-extrabold tracking-[0.05em] bg-gold text-white border border-gold hover:bg-gold-600 transition-colors"
         >
           TERMIN BUCHEN
-        </button>
+        </a>
       </div>
     </div>
   );

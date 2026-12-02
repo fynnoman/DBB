@@ -126,12 +126,15 @@ export default function Header() {
 
         {/* Actions */}
         <div className="flex items-center gap-1.5 md:gap-2 flex-shrink-0">
-          <button
-            type="button"
+          <a
+            href={site.doctolib}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Termin online über Doctolib buchen"
             className="hidden sm:inline-flex min-h-[44px] px-[18px] rounded-full items-center justify-center text-[13px] font-extrabold tracking-[.05em] bg-gold text-white border border-gold hover:bg-gold-600 transition-colors duration-500 ease-editorial"
           >
             TERMIN BUCHEN
-          </button>
+          </a>
           <button
             type="button"
             aria-label="Telefon"

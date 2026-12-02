@@ -11,6 +11,8 @@ export const site = {
   },
   phone: "+49 6831 9669990",
   email: "info@kardiopraxis-saarlouis.de",
+  doctolib:
+    "https://www.doctolib.de/kardiologie/saarlouis/denisa-babeanu-bauer?utm_campaign=website-button&utm_source=online-booking&utm_medium=referral",
   copyrightYear: 2026,
   serviceArea: ["Saarlouis", "Merzig", "Saarbrücken"],
   mapsEmbed:

@@ -153,6 +153,8 @@ export default function PvsDatenschutzPage() {
         title="Detailfragen zur Abrechnung?"
         lead="Für konkrete Rückfragen zur Rechnungsstellung oder Datenübermittlung ist der direkte Kontakt am schnellsten."
         primaryLabel="KONTAKT AUFNEHMEN"
+        primaryHref="/kontakt"
+        primaryExternal={false}
         secondaryLabel="Vollständiger Datenschutz"
         secondaryHref="/datenschutz"
       />

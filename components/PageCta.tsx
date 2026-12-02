@@ -1,16 +1,21 @@
 import Link from "next/link";
 import { Reveal } from "@/components/Reveal";
+import { site } from "@/lib/site";
 
 export function PageCta({
   title,
   lead,
   primaryLabel = "TERMIN BUCHEN",
+  primaryHref = site.doctolib,
+  primaryExternal = true,
   secondaryLabel,
   secondaryHref,
 }: {
   title?: string;
   lead?: string;
   primaryLabel?: string;
+  primaryHref?: string;
+  primaryExternal?: boolean;
   secondaryLabel?: string;
   secondaryHref?: string;
 }) {
@@ -40,12 +45,20 @@ export function PageCta({
                 )}
               </div>
               <div className="flex flex-wrap gap-3 md:justify-end">
-                <button
-                  type="button"
+                <a
+                  href={primaryHref}
+                  {...(primaryExternal
+                    ? { target: "_blank", rel: "noopener noreferrer" }
+                    : {})}
+                  aria-label={
+                    primaryHref === site.doctolib
+                      ? "Termin online über Doctolib buchen"
+                      : primaryLabel
+                  }
                   className="min-h-[52px] px-6 rounded-full inline-flex items-center justify-center text-[13px] font-extrabold tracking-[0.05em] bg-gold text-white border border-gold hover:bg-gold-600 hover:shadow-cardHover transition-all duration-500 ease-editorial"
                 >
                   {primaryLabel}
-                </button>
+                </a>
                 {secondaryHref && secondaryLabel && (
                   <Link
                     href={secondaryHref}

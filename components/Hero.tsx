@@ -77,12 +77,15 @@ export default function Hero() {
             className="flex justify-center animate-floatIn"
             style={{ animationDelay: "0.7s" }}
           >
-            <button
-              type="button"
+            <a
+              href={site.doctolib}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Termin online über Doctolib buchen"
               className="min-h-[48px] px-5 md:px-6 rounded-full inline-flex items-center justify-center text-[12px] md:text-[13px] font-extrabold tracking-[0.05em] bg-gold text-white border border-gold hover:bg-gold-600 hover:shadow-cardHover transition-all duration-500 ease-editorial"
             >
               TERMIN BUCHEN
-            </button>
+            </a>
           </div>
         </div>
       </div>

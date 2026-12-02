@@ -61,9 +61,6 @@ export default function DatenschutzPage() {
       <Reveal>
         <header className="mb-10 md:mb-14">
           <p className="kicker mb-3">Datenschutz</p>
-          <h1 className="font-display text-[clamp(30px,4vw,48px)] leading-[1.1] text-ink mb-5">
-            Datenschutzerklärung
-          </h1>
           <p className="text-[16px] md:text-[17px] leading-[1.7] text-ink/80 italic">
             Informationen zur Verarbeitung personenbezogener Daten
           </p>

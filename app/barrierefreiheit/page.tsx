@@ -8,9 +8,6 @@ export default function BarrierefreiheitPage() {
   return (
     <section className="container-shell max-w-3xl py-24 md:py-32">
       <p className="kicker mb-3">Barrierefreiheit</p>
-      <h1 className="font-display text-[32px] md:text-[38px] text-ink leading-[1.2]">
-        Erklärung zur Barrierefreiheit
-      </h1>
 
       <div className="mt-10 space-y-8 text-muted leading-[1.75] text-[16px]">
         <p>

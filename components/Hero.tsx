@@ -27,6 +27,18 @@ export default function Hero() {
       <div className="container-shell max-w-[1220px] min-h-[calc(100vh-88px)] grid place-items-center text-center pt-[12px] pb-[64px] md:pt-[32px] md:pb-[90px] min-w-0">
         <div className="max-w-[1100px] w-full min-w-0">
           <div
+            className="mx-auto mb-5 md:mb-7 max-w-[720px] animate-floatIn"
+            style={{ animationDelay: "0.02s" }}
+          >
+            <p className="font-display text-[clamp(22px,2.6vw,32px)] leading-[1.15] tracking-[-0.01em] text-[#b7121a]">
+              Praxiseröffnung im Februar
+            </p>
+            <p className="mt-1.5 md:mt-2 text-[clamp(14px,1.3vw,17px)] leading-[1.4] text-[#b7121a]/90 tracking-[0.005em]">
+              Kontaktaufnahme ab dem 4. Januar
+            </p>
+          </div>
+
+          <div
             className="mx-auto mb-5 md:mb-7 w-[132px] h-[132px] md:w-[160px] md:h-[160px] rounded-full overflow-hidden relative animate-floatIn -mt-2 md:mt-0"
             style={{ animationDelay: "0.05s" }}
           >

@@ -13,9 +13,9 @@ export default function ImpressumPage() {
       </p>
 
       <div className="mt-10 space-y-8 text-muted leading-[1.7]">
-        <div>
-          <p className="kicker">Praxis</p>
-          <p className="mt-2 text-ink">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Praxis</p>
+          <p className="text-ink">
             {site.fullName}
           </p>
           <p>{site.descriptor}</p>
@@ -28,23 +28,23 @@ export default function ImpressumPage() {
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Kontakt</p>
-          <p className="mt-2">Telefon: {site.phone}</p>
-          <p>E-Mail: {site.email}</p>
+        <div className="space-y-2">
+          <p className="kicker mb-1">Kontakt</p>
+          <p>Telefon: {site.phone}</p>
+          <p>E‑Mail: {site.email}</p>
         </div>
 
-        <div>
-          <p className="kicker">Berufsbezeichnung</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Berufsbezeichnung</p>
+          <p>
             Ärztin, Fachärztin für Innere Medizin und Kardiologie. Verliehen in
             der Bundesrepublik Deutschland.
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Zuständige Kammer und Aufsichtsbehörde</p>
-          <p className="mt-2 text-ink">Ärztekammer des Saarlandes</p>
+        <div className="space-y-2">
+          <p className="kicker mb-1">Zuständige Kammer und Aufsichtsbehörde</p>
+          <p className="text-ink">Ärztekammer des Saarlandes</p>
           <p>
             Faktoreistraße 4
             <br />
@@ -52,7 +52,7 @@ export default function ImpressumPage() {
             <br />
             Telefon: 0681 / 4003-0
             <br />
-            E-Mail: info@aeksaar.de
+            E‑Mail: info@aeksaar.de
             <br />
             <a
               href="https://www.aerztekammer-saarland.de"
@@ -65,9 +65,9 @@ export default function ImpressumPage() {
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Berufsrechtliche Regelungen</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Berufsrechtliche Regelungen</p>
+          <p>
             Berufsordnung für die Ärztinnen und Ärzte des Saarlandes.
             Heilberufekammergesetz des Saarlandes. Gebührenordnung für Ärzte
             (GOÄ). Die genannten Regelungen sind über die Ärztekammer des
@@ -75,34 +75,34 @@ export default function ImpressumPage() {
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Berufshaftpflichtversicherung</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Berufshaftpflichtversicherung</p>
+          <p>
             Name und Anschrift der Berufshaftpflichtversicherung werden auf
             Anfrage mitgeteilt. Geltungsbereich: Bundesrepublik Deutschland.
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Umsatzsteuer</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Umsatzsteuer</p>
+          <p>
             Heilbehandlungen im Bereich der Humanmedizin sind nach § 4 Nr. 14
             Umsatzsteuergesetz (UStG) von der Umsatzsteuer befreit. Eine
             Umsatzsteuer-Identifikationsnummer wird daher nicht ausgewiesen.
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Redaktionell verantwortlich</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Redaktionell verantwortlich</p>
+          <p>
             Inhaltlich verantwortlich gemäß § 18 Abs. 2 Medienstaatsvertrag
             (MStV): {site.fullName}, Anschrift wie oben.
           </p>
         </div>
 
-        <div>
-          <p className="kicker">EU-Streitschlichtung</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">EU-Streitschlichtung</p>
+          <p>
             Die Europäische Kommission stellt eine Plattform zur
             Online-Streitbeilegung (OS) bereit:{" "}
             <a
@@ -119,9 +119,9 @@ export default function ImpressumPage() {
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Haftung für Inhalte und Links</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Haftung für Inhalte und Links</p>
+          <p>
             Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene
             Inhalte auf diesen Seiten nach den allgemeinen Gesetzen
             verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter
@@ -132,10 +132,10 @@ export default function ImpressumPage() {
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Rechtlicher Hinweis</p>
-          <p className="mt-2 text-ink">Inhalt des Online-Angebotes</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Rechtlicher Hinweis</p>
+          <p className="text-ink">Inhalt des Online-Angebotes</p>
+          <p>
             Die auf diesen Internetseiten zur Verfügung gestellten Inhalte sind
             nach bestem Wissen verlässlich und sorgfältig erarbeitet. Wir
             übernehmen jedoch keine Gewährleistung für die Vollständigkeit,
@@ -150,7 +150,7 @@ export default function ImpressumPage() {
             nachweislich vorsätzliches oder grob fahrlässiges Verschulden
             vorliegt.
           </p>
-          <p className="mt-4">
+          <p>
             Die auf dieser Homepage für Sie bereitgestellten
             Gesundheitsinformationen dürfen weder als Ersatz für professionelle
             Beratung und/oder Behandlung durch approbierte Ärztinnen und Ärzte
@@ -160,7 +160,7 @@ export default function ImpressumPage() {
             bereitgestellten Gesundheitsinformationen nicht den Arztbesuch
             ersetzen.
           </p>
-          <p className="mt-4">
+          <p>
             Alle Angebote sind frei bleibend und unverbindlich. Wir behalten es
             uns ausdrücklich vor, Teile der Seiten oder das gesamte Angebot
             ohne gesonderte Ankündigung zu verändern, zu ergänzen, zu löschen
@@ -168,9 +168,9 @@ export default function ImpressumPage() {
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Verweise und Links</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Verweise und Links</p>
+          <p>
             Trotz sorgfältiger Kontrolle externer Links übernehmen wir keine
             Haftung für deren Inhalte. Für den Inhalt verlinkter Stellen sind
             ausschließlich deren Betreiber verantwortlich. Bei direkten oder
@@ -198,18 +198,18 @@ export default function ImpressumPage() {
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Hinweis zum Allgemeinen Gleichbehandlungsgesetz (AGG)</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Hinweis zum Allgemeinen Gleichbehandlungsgesetz (AGG)</p>
+          <p>
             Aus Gründen der leichteren Lesbarkeit wird teilweise auf eine
             geschlechterspezifische Differenzierung verzichtet. Entsprechende
             Begriffe gelten im Sinne der Gleichbehandlung für alle Geschlechter.
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Urheber- und Kennzeichenrecht / Copyright</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Urheber- und Kennzeichenrecht / Copyright</p>
+          <p>
             Alle auf dieser Website verwendeten Grafiken, Bilder und Texte
             sind selbst erstellt. Die Rechte daran liegen bei{" "}
             {site.fullName}. Eine Vervielfältigung oder Verwendung ist nur

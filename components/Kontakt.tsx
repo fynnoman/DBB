@@ -27,7 +27,7 @@ export default function Kontakt() {
                 {site.address.zipCity}
               </ContactRow>
               <ContactRow label="Telefon">{site.phone}</ContactRow>
-              <ContactRow label="E-Mail">{site.email}</ContactRow>
+              <ContactRow label="E‑Mail">{site.email}</ContactRow>
               <div className="mt-6 rounded-[16px] border-l-4 border-gold bg-gold-50/80 p-5">
                 <div className="text-[13px] tracking-[0.14em] font-extrabold uppercase text-gold-700 mb-1.5">
                   Terminabsage
@@ -54,7 +54,7 @@ export default function Kontakt() {
               </h3>
 
               <Field label="Name *" name="name" type="text" required />
-              <Field label="E-Mail *" name="email" type="email" required />
+              <Field label="E‑Mail *" name="email" type="email" required />
               <Field label="Telefon *" name="phone" type="tel" required />
 
               <label className="block text-[13px] text-muted mt-3 mb-1.5">

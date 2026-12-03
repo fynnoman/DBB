@@ -29,7 +29,7 @@ function H3({ children }: { children: React.ReactNode }) {
 
 function P({ children }: { children: React.ReactNode }) {
   return (
-    <p className="text-[15.5px] md:text-[16px] leading-[1.75] text-ink/85">
+    <p className="text-[15.5px] md:text-[16px] leading-[1.75] text-ink/85 mb-4 last:mb-0">
       {children}
     </p>
   );
@@ -37,7 +37,7 @@ function P({ children }: { children: React.ReactNode }) {
 
 function UL({ children }: { children: React.ReactNode }) {
   return (
-    <ul className="space-y-2.5 text-[15.5px] md:text-[16px] leading-[1.7] text-ink/85 pl-0">
+    <ul className="space-y-2.5 text-[15.5px] md:text-[16px] leading-[1.7] text-ink/85 pl-0 mb-4 last:mb-0">
       {children}
     </ul>
   );
@@ -130,23 +130,23 @@ export default function DatenschutzPage() {
         <Reveal>
           <H2 id="verantwortlich">1. Verantwortliche Stelle</H2>
           <P>Verantwortlich für die Verarbeitung personenbezogener Daten ist:</P>
-          <div className="mt-4 rounded-[16px] border-l-4 border-gold bg-gold-50/60 p-5">
-            <p className="font-display text-[20px] text-ink leading-tight">
+          <div className="mt-4 rounded-[16px] border-l-4 border-gold bg-gold-50/60 p-5 space-y-2">
+            <p className="font-display text-[20px] text-ink leading-tight mb-0">
               {site.fullName}
             </p>
-            <p className="text-ink/85 mt-1">Kardiologische Privatpraxis</p>
+            <p className="text-ink/85">Kardiologische Privatpraxis</p>
             <p className="text-ink/85">
               Fachärztin für Innere Medizin und Kardiologie
             </p>
-            <p className="text-ink/85 mt-3">
+            <p className="text-ink/85 pt-2">
               {site.address.street}
               <br />
               {site.address.zipCity}
             </p>
-            <p className="text-ink/85 mt-3">
+            <p className="text-ink/85">
               Telefon: {site.phone}
               <br />
-              E-Mail: {site.email}
+              E‑Mail: {site.email}
             </p>
           </div>
           <P>
@@ -159,9 +159,9 @@ export default function DatenschutzPage() {
         <Reveal>
           <H2 id="hosting">2. Hosting und Server-Logdateien</H2>
           <P>Diese Website wird bei folgendem Anbieter gehostet:</P>
-          <div className="mt-4 rounded-[16px] border border-line bg-white/70 p-5">
+          <div className="mt-4 rounded-[16px] border border-line bg-white/70 p-5 space-y-2">
             <p className="text-ink font-semibold">IONOS SE</p>
-            <p className="text-ink/85 mt-1">
+            <p className="text-ink/85">
               Elgendorfer Straße 57
               <br />
               56410 Montabaur
@@ -379,7 +379,7 @@ export default function DatenschutzPage() {
           <UL>
             <LI>Vor- und Nachname</LI>
             <LI>Geburtsdatum</LI>
-            <LI>Telefonnummer und E-Mail-Adresse</LI>
+            <LI>Telefonnummer und E‑Mail‑Adresse</LI>
             <LI>Versicherungsstatus</LI>
             <LI>Terminart und Terminzeitpunkt</LI>
             <LI>Behandlungsanlass</LI>
@@ -388,7 +388,7 @@ export default function DatenschutzPage() {
           <P>
             Die Verarbeitung dient der Organisation der medizinischen Betreuung,
             der Terminplanung sowie gegebenenfalls der Übermittlung von
-            Terminbestätigungen und Terminerinnerungen per E-Mail oder SMS.
+            Terminbestätigungen und Terminerinnerungen per E‑Mail oder SMS.
           </P>
           <P>
             Im Rahmen der digitalen Patientenverwaltung werden zusätzlich die
@@ -658,10 +658,10 @@ export default function DatenschutzPage() {
 
         <Reveal>
           <H2 id="kontaktaufnahme">
-            11. Kontaktaufnahme per Telefon und E-Mail
+            11. Kontaktaufnahme per Telefon und E‑Mail
           </H2>
           <P>
-            Bei einer Kontaktaufnahme per Telefon oder E-Mail werden die
+            Bei einer Kontaktaufnahme per Telefon oder E‑Mail werden die
             mitgeteilten personenbezogenen Daten zur Bearbeitung des jeweiligen
             Anliegens verarbeitet.
           </P>
@@ -679,7 +679,7 @@ export default function DatenschutzPage() {
             DSGVO.
           </P>
           <P>
-            Da gewöhnliche E-Mails nicht in jedem Fall ausreichend gegen den
+            Da gewöhnliche E‑Mails nicht in jedem Fall ausreichend gegen den
             Zugriff unbefugter Dritter geschützt sind, sollten vertrauliche
             medizinische Informationen, Befunde oder andere sensible
             Gesundheitsdaten möglichst über geschützte Kommunikationswege oder
@@ -1032,24 +1032,24 @@ export default function DatenschutzPage() {
             Art. 77 DSGVO.
           </P>
           <P>Die zuständige Datenschutzaufsichtsbehörde ist:</P>
-          <div className="mt-4 rounded-[16px] border border-line bg-white/70 p-5">
+          <div className="mt-4 rounded-[16px] border border-line bg-white/70 p-5 space-y-2">
             <p className="text-ink font-semibold">
               Unabhängiges Datenschutzzentrum Saarland
             </p>
-            <p className="text-ink/85 mt-1">
+            <p className="text-ink/85">
               Landesbeauftragte für Datenschutz und Informationsfreiheit
             </p>
-            <p className="text-ink/85 mt-3">
+            <p className="text-ink/85 pt-2">
               Fritz-Dobisch-Straße 12
               <br />
               66111 Saarbrücken
             </p>
-            <p className="text-ink/85 mt-3">
+            <p className="text-ink/85">
               Telefon: 0681 94781-0
               <br />
               Telefax: 0681 94781-29
               <br />
-              E-Mail: poststelle@datenschutz.saarland.de
+              E‑Mail: poststelle@datenschutz.saarland.de
             </p>
           </div>
         </Reveal>

@@ -223,7 +223,7 @@ export default function PatientenPage() {
 
       <PageCta
         title="Fragen zur Abrechnung oder Vorbereitung?"
-        lead="Wir klären alle Details vor Ihrem Termin. Telefonisch, per E-Mail oder über das Kontaktformular."
+        lead="Wir klären alle Details vor Ihrem Termin. Telefonisch, per E‑Mail oder über das Kontaktformular."
         primaryLabel="TERMIN ANFRAGEN"
         secondaryLabel="Zu den Leistungen"
         secondaryHref="/#leistungen"

@@ -36,7 +36,7 @@ export default function Footer() {
             </address>
             <div className="mt-3 text-[14px] leading-[1.7] text-muted">
               <div>Telefon: {site.phone}</div>
-              <div>E-Mail: {site.email}</div>
+              <div>E‑Mail: {site.email}</div>
             </div>
           </FooterCol>
 

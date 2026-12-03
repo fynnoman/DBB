@@ -22,24 +22,24 @@ export default function BarrierefreiheitPage() {
           dass die Inhalte für alle Nutzerinnen und Nutzer zugänglich sind.
         </p>
 
-        <div>
-          <p className="kicker">Geltungsbereich</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Geltungsbereich</p>
+          <p>
             Diese Erklärung zur Barrierefreiheit gilt für die Website der
             kardiologischen Privatpraxis {site.fullName} in {site.city}.
           </p>
         </div>
 
-        <div>
-          <p className="kicker">
+        <div className="space-y-2">
+          <p className="kicker mb-1">
             Stand der Vereinbarkeit mit den Anforderungen
           </p>
-          <p className="mt-2">
+          <p>
             Die Anforderungen des Barrierefreiheitsstärkungsgesetzes (BFSG)
             und der BITV 2.0 sind noch nicht vollständig erfüllt. Einzelne
             Inhalte sind noch nicht vollständig barrierefrei.
           </p>
-          <p className="mt-2">
+          <p>
             Zum Beispiel: Downloads, die vor 2025 eingestellt wurden. Später
             eingestellte PDF-Dateien werden vermehrt in barrierefreier
             Version erstellt bzw. schnellstmöglich durch eine solche
@@ -47,9 +47,9 @@ export default function BarrierefreiheitPage() {
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Kontinuierliche Verbesserung</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Kontinuierliche Verbesserung</p>
+          <p>
             Wir arbeiten kontinuierlich daran, die Barrierefreiheit dieser
             Website zu verbessern. Sollten Sie auf Barrieren stoßen oder
             Verbesserungsvorschläge haben, freuen wir uns über Ihre
@@ -57,50 +57,50 @@ export default function BarrierefreiheitPage() {
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Barrieren melden</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Barrieren melden</p>
+          <p>
             Wenn Sie Barrieren auf dieser Website feststellen oder
             Anmerkungen zur Barrierefreiheit haben, kontaktieren Sie uns
             bitte:
           </p>
-          <p className="mt-4 text-ink font-display text-[22px]">
+          <p className="text-ink font-display text-[22px] pt-2">
             {site.brand}
           </p>
           <p>{site.descriptor}</p>
           <p>{site.fullName}</p>
-          <p className="mt-2">
+          <p>
             {site.address.street}
             <br />
             {site.address.zipCity}
             <br />
             Deutschland
           </p>
-          <p className="mt-2">
+          <p>
             Telefon: {site.phone}
             <br />
-            E-Mail: {site.email}
+            E‑Mail: {site.email}
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Durchsetzungsverfahren</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Durchsetzungsverfahren</p>
+          <p>
             Sollte innerhalb von sechs Wochen keine zufriedenstellende
             Antwort auf Ihre Hinweise oder Anfragen zur Barrierefreiheit
             erfolgen, können Sie sich an die Schlichtungsstelle nach § 16
             BGG wenden:
           </p>
-          <p className="mt-4 text-ink">Schlichtungsstelle BGG</p>
+          <p className="text-ink pt-2">Schlichtungsstelle BGG</p>
           <p>
             Mauerstraße 53
             <br />
             10117 Berlin
           </p>
-          <p className="mt-2">
+          <p>
             Telefon: 030 18 527 2805
             <br />
-            E-Mail: info@schlichtungsstelle-bgg.de
+            E‑Mail: info@schlichtungsstelle-bgg.de
             <br />
             Website:{" "}
             <a
@@ -114,16 +114,16 @@ export default function BarrierefreiheitPage() {
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Physische Barrierefreiheit</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Physische Barrierefreiheit</p>
+          <p>
             Die Praxis ist barrierefrei über den Hinterhof erreichbar.
           </p>
         </div>
 
-        <div>
-          <p className="kicker">Erstellung dieser Erklärung</p>
-          <p className="mt-2">
+        <div className="space-y-2">
+          <p className="kicker mb-1">Erstellung dieser Erklärung</p>
+          <p>
             Diese Erklärung wurde im November 2026 erstellt und zuletzt am
             23. November 2026 überprüft.
           </p>

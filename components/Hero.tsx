@@ -31,7 +31,7 @@ export default function Hero() {
             style={{ animationDelay: "0.02s" }}
           >
             <p className="font-display text-[clamp(22px,2.6vw,32px)] leading-[1.15] tracking-[-0.01em] text-[#b7121a]">
-              Praxiseröffnung im Februar
+              Praxiseröffnung im Februar 2027
             </p>
             <p className="mt-1.5 md:mt-2 text-[clamp(14px,1.3vw,17px)] leading-[1.4] text-[#b7121a]/90 tracking-[0.005em]">
               Kontaktaufnahme ab dem 4. Januar 2027

@@ -39,7 +39,7 @@ export default function Hero() {
           </div>
 
           <div
-            className="mx-auto mb-5 md:mb-7 w-[132px] h-[132px] md:w-[160px] md:h-[160px] rounded-full overflow-hidden relative animate-floatIn -mt-2 md:mt-0"
+            className="mx-auto mb-5 md:mb-7 w-[220px] h-[220px] md:w-[280px] md:h-[280px] rounded-full overflow-hidden relative animate-floatIn -mt-2 md:mt-0"
             style={{ animationDelay: "0.05s" }}
           >
             <div className="absolute inset-0 animate-pulse60 will-change-transform">
@@ -48,9 +48,9 @@ export default function Hero() {
                 alt="DBB KARDIO"
                 fill
                 priority
-                sizes="(min-width: 768px) 320px, 264px"
+                sizes="(min-width: 768px) 560px, 440px"
                 quality={95}
-                className="object-contain"
+                className="object-contain scale-[1.4]"
               />
             </div>
           </div>

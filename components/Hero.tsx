@@ -34,7 +34,7 @@ export default function Hero() {
               Praxiseröffnung im Februar
             </p>
             <p className="mt-1.5 md:mt-2 text-[clamp(14px,1.3vw,17px)] leading-[1.4] text-[#b7121a]/90 tracking-[0.005em]">
-              Kontaktaufnahme ab dem 4. Januar
+              Kontaktaufnahme ab dem 4. Januar 2027
             </p>
           </div>
 
@@ -68,7 +68,7 @@ export default function Hero() {
             style={{ animationDelay: "0.25s" }}
           >
             <span className="block sm:inline">Dr. medic Denisa</span>{" "}
-            <span className="block sm:inline">Babeanu-Bauer</span>
+            <span className="block sm:inline">Babeanu‑Bauer</span>
           </h1>
 
           <p

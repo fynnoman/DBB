@@ -64,7 +64,7 @@ export default function UeberMichPage() {
               <li>• Funktionsabteilung / Echokardiographielabor</li>
               <li>
                 • Zentrale Notaufnahme und Notaufnahmestation
-                (Funktionsoberärztin)
+                (Oberarzt Vertretung)
               </li>
             </ul>
           </VitaItem>

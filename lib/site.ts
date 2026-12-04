@@ -1,6 +1,6 @@
 export const site = {
   brand: "DBB KARDIO",
-  fullName: "Dr. medic Denisa Babeanu-Bauer",
+  fullName: "Dr. medic Denisa Babeanu‑Bauer",
   descriptor: "Kardiologische Privatpraxis",
   city: "Saarlouis",
   location: "Saarlouis-Fraulautern",

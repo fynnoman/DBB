@@ -39,7 +39,7 @@ export default function Hero() {
           </div>
 
           <div
-            className="mx-auto mb-5 md:mb-7 w-[220px] h-[220px] md:w-[280px] md:h-[280px] rounded-full overflow-hidden relative animate-floatIn -mt-2 md:mt-0"
+            className="mx-auto mb-5 md:mb-7 w-[240px] h-[240px] md:w-[320px] md:h-[320px] relative animate-floatIn -mt-2 md:mt-0"
             style={{ animationDelay: "0.05s" }}
           >
             <div className="absolute inset-0 animate-pulse60 will-change-transform">
@@ -50,7 +50,7 @@ export default function Hero() {
                 priority
                 sizes="(min-width: 768px) 560px, 440px"
                 quality={95}
-                className="object-contain scale-[1.4]"
+                className="object-contain"
               />
             </div>
           </div>

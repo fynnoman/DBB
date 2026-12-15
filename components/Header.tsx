@@ -103,13 +103,13 @@ export default function Header() {
           href="/"
           className="flex items-center gap-3 group min-w-0"
         >
-          <span className="relative block w-[42px] h-[42px] md:w-[52px] md:h-[52px] xl:w-[62px] xl:h-[62px] rounded-full overflow-hidden flex-shrink-0">
+          <span className="relative block w-[48px] h-[48px] md:w-[60px] md:h-[60px] xl:w-[72px] xl:h-[72px] flex-shrink-0">
             <Image
               src="/logo.png"
               alt="DBB KARDIO Logo"
               fill
               priority
-              sizes="62px"
+              sizes="72px"
               className="object-contain"
             />
           </span>

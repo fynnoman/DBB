@@ -44,7 +44,7 @@ export default function Hero() {
           >
             <div className="absolute inset-0 animate-pulse60 will-change-transform">
               <Image
-                src="/logo.png"
+                src="/logo.png?v=4"
                 alt="DBB KARDIO"
                 fill
                 priority

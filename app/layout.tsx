@@ -36,8 +36,8 @@ export const metadata: Metadata = {
   applicationName: site.brand,
   formatDetection: { telephone: true, address: true, email: true },
   icons: {
-    icon: "/logo.png",
-    apple: "/logo.png",
+    icon: "/logo.png?v=4",
+    apple: "/logo.png?v=4",
   },
   openGraph: {
     title: `${site.brand} · ${site.descriptor} ${site.city}`,
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
       "Persönliche Kardiologie in Saarlouis. Für Privatpatienten und Selbstzahler.",
     locale: "de_DE",
     type: "website",
-    images: [{ url: "/logo.png", width: 512, height: 512 }],
+    images: [{ url: "/logo.png?v=4", width: 512, height: 512 }],
   },
   robots: { index: true, follow: true },
 };
@@ -76,7 +76,7 @@ const businessJsonLd = {
     addressCountry: "DE",
   },
   areaServed: "Saarland, Saarlouis, Merzig, Saarbrücken",
-  image: "/logo.png",
+  image: "/logo.png?v=4",
   priceRange: "GOÄ",
 };
 

@@ -105,7 +105,7 @@ export default function Header() {
         >
           <span className="relative block w-[48px] h-[48px] md:w-[60px] md:h-[60px] xl:w-[72px] xl:h-[72px] flex-shrink-0">
             <Image
-              src="/logo.png"
+              src="/logo.png?v=4"
               alt="DBB KARDIO Logo"
               fill
               priority

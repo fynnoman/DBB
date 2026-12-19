@@ -27,7 +27,7 @@ export default function Kontakt() {
                 {site.address.zipCity}
               </ContactRow>
               <ContactRow label="Telefon">{site.phone}</ContactRow>
-              <ContactRow label="E‑Mail">{site.email}</ContactRow>
+              <ContactRow label="E‑Mail"><a href={`mailto:${site.email}`} className="hover:text-gold transition-colors">{site.email}</a></ContactRow>
               <div className="mt-6 rounded-[16px] border-l-4 border-gold bg-gold-50/80 p-5">
                 <div className="text-[13px] tracking-[0.14em] font-extrabold uppercase text-gold-700 mb-1.5">
                   Terminabsage

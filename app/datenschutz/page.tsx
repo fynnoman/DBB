@@ -146,7 +146,7 @@ export default function DatenschutzPage() {
             <p className="text-ink/85">
               Telefon: {site.phone}
               <br />
-              E‑Mail: {site.email}
+              E‑Mail: <a href={`mailto:${site.email}`} className="hover:text-gold transition-colors">{site.email}</a>
             </p>
           </div>
           <P>

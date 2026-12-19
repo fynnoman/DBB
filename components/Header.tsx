@@ -142,13 +142,13 @@ export default function Header() {
           >
             <PhoneIcon />
           </button>
-          <button
-            type="button"
+          <a
+            href={`mailto:${site.email}`}
             aria-label="E-Mail"
             className="hidden sm:grid w-11 h-11 rounded-full border border-line place-items-center text-ink/80 hover:text-ink hover:border-gold transition-colors"
           >
             <MailIcon />
-          </button>
+          </a>
 
           <div className="relative" ref={wrapRef}>
             <button

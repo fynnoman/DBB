@@ -75,6 +75,8 @@ const businessJsonLd = {
     addressLocality: "Saarlouis",
     addressCountry: "DE",
   },
+  telephone: site.phone,
+  email: site.email,
   areaServed: "Saarland, Saarlouis, Merzig, Saarbrücken",
   image: "/logo.png?v=4",
   priceRange: "GOÄ",

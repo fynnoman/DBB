@@ -31,7 +31,7 @@ export default function ImpressumPage() {
         <div className="space-y-2">
           <p className="kicker mb-1">Kontakt</p>
           <p>Telefon: {site.phone}</p>
-          <p>E‑Mail: {site.email}</p>
+          <p>E‑Mail: <a href={`mailto:${site.email}`} className="hover:text-gold transition-colors">{site.email}</a></p>
         </div>
 
         <div className="space-y-2">

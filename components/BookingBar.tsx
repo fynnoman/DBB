@@ -30,13 +30,13 @@ export default function BookingBar() {
         >
           <PhoneMark /> ANRUF
         </button>
-        <button
-          type="button"
+        <a
+          href={`mailto:${site.email}`}
           title="E-Mail"
           className="whitespace-nowrap min-h-[40px] px-4 rounded-full inline-flex items-center gap-2 text-[12px] md:text-[13px] font-extrabold tracking-[0.05em] border border-gold text-ink hover:bg-gold/10 transition-colors"
         >
           <MailMark /> E-MAIL
-        </button>
+        </a>
         <a
           href={site.doctolib}
           target="_blank"

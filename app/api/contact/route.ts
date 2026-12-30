@@ -47,11 +47,11 @@ export async function POST(request: Request) {
   const field = (name: string) => typeof body[name] === "string" ? (body[name] as string).trim() : "";
   const name = field("name"), email = field("email"), phone = field("phone"), message = field("message");
   const requestId = field("requestId");
-  if (field("website") || body.organizationalOnly !== true ||
+  if (field("website") ||
       !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(requestId) ||
       !name || name.length > 120 || email.length > 254 || !emailPattern.test(email) ||
       phone.length > 60 || !message || message.length > 1500) {
-    return json({ ok: false, error: "Bitte überprüfen Sie Ihre Eingaben und bestätigen Sie den Hinweis." }, 400);
+    return json({ ok: false, error: "Bitte überprüfen Sie Ihre Eingaben." }, 400);
   }
 
   // Send only to the practice address configured in the website. Do not log request content.

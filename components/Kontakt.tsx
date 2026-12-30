@@ -1,12 +1,9 @@
 "use client";
 
-import { useState } from "react";
 import { Reveal } from "@/components/Reveal";
 import { site } from "@/lib/site";
 
 export default function Kontakt() {
-  const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
-
   return (
     <section id="kontakt" className="relative cv-auto">
       <div className="container-shell max-w-[1440px] py-[72px] md:py-[100px] px-4">
@@ -41,64 +38,32 @@ export default function Kontakt() {
           </Reveal>
 
           <Reveal delay={0.1}>
-            <form
-              className="rounded-[22px] border border-line bg-white/60 p-7 md:p-8 h-full"
-              onSubmit={(e) => {
-                e.preventDefault();
-                setStatus("sending");
-                setTimeout(() => setStatus("sent"), 800);
-              }}
-            >
+            <div className="rounded-[22px] border border-line bg-white/60 p-7 md:p-8 h-full">
               <h3 className="font-display text-[26px] mt-0 mb-5">
-                Kontaktformular
+                Kontakt per E-Mail
               </h3>
-
-              <Field label="Name *" name="name" type="text" required />
-              <Field label="E‑Mail *" name="email" type="email" required />
-              <Field label="Telefon *" name="phone" type="tel" required />
-
-              <label className="block text-[13px] text-muted mt-3 mb-1.5">
-                Ihre Nachricht *
-              </label>
-              <textarea
-                name="message"
-                required
-                aria-required="true"
-                className="w-full border border-line rounded-[12px] px-3.5 py-3.5 min-h-[130px] bg-white focus:border-gold focus:outline-none transition-colors"
-              />
-              <p className="text-[12px] text-muted mt-2">
-                * Pflichtfeld
+              <p className="text-[15px] leading-[1.7] text-ink">
+                Für organisatorische Anfragen erreichen Sie unsere Praxis direkt per E-Mail.
+                Das Online-Kontaktformular steht vorübergehend nicht zur Verfügung.
               </p>
-
-              <button
-                type="submit"
-                disabled={status !== "idle"}
-                className="mt-5 min-h-[48px] px-6 rounded-full inline-flex items-center justify-center text-[13px] font-extrabold tracking-[0.05em] bg-gold text-white border border-gold hover:bg-gold-600 hover:shadow-cardHover transition-all duration-500 ease-editorial disabled:opacity-70"
+              <a
+                href={`mailto:${site.email}`}
+                className="mt-5 min-h-[48px] px-6 rounded-full inline-flex items-center justify-center text-[13px] font-extrabold tracking-[0.05em] bg-gold text-white border border-gold hover:bg-gold-600 hover:shadow-cardHover transition-all duration-500 ease-editorial"
               >
-                {status === "idle"
-                  ? "NACHRICHT SENDEN"
-                  : status === "sending"
-                    ? "WIRD GESENDET…"
-                    : "NACHRICHT ERHALTEN"}
-              </button>
-              {status === "sent" && (
-                <p className="text-forest mt-3 text-[14px]">
-                  Vielen Dank, wir melden uns bei Ihnen.
-                </p>
-              )}
-              <p className="mt-5 text-[13px] md:text-[13.5px] leading-[1.6] text-ink/70">
-                Das Kontaktformular dient ausschließlich organisatorischen
-                Anliegen. Eine medizinische Beratung erfolgt hierüber nicht. Bei
-                lebensbedrohlichen Notfällen wählen Sie bitte die{" "}
-                <a
-                  href="tel:112"
-                  className="font-semibold underline-offset-4 hover:underline"
-                >
-                  112
-                </a>
-                .
+                E-MAIL VERFASSEN
+              </a>
+              <p className="mt-3 text-[14px] text-muted break-words">
+                <a href={`mailto:${site.email}`} className="hover:text-gold transition-colors">{site.email}</a>
               </p>
-            </form>
+              <p className="mt-5 text-[13px] md:text-[13.5px] leading-[1.6] text-ink/70">
+                Der Link öffnet Ihr E-Mail-Programm. Bitte senden Sie Ihre Nachricht
+                dort selbst ab. Bitte übermitteln Sie per E-Mail keine medizinischen
+                Befunde oder sensiblen Gesundheitsdaten. Eine medizinische Beratung
+                erfolgt hierüber nicht. Bei lebensbedrohlichen Notfällen wählen Sie
+                bitte die{" "}
+                <a href="tel:112" className="font-semibold underline-offset-4 hover:underline">112</a>.
+              </p>
+            </div>
           </Reveal>
         </div>
 
@@ -157,19 +122,3 @@ function ContactRow({
   );
 }
 
-function Field({
-  label,
-  ...props
-}: React.InputHTMLAttributes<HTMLInputElement> & { label: string }) {
-  return (
-    <>
-      <label className="block text-[13px] text-muted mt-3 mb-1.5">
-        {label}
-      </label>
-      <input
-        {...props}
-        className="w-full border border-line rounded-[12px] px-3.5 py-3.5 bg-white focus:border-gold focus:outline-none transition-colors"
-      />
-    </>
-  );
-}

@@ -28,7 +28,6 @@ export default function Kontakt() {
       phone: String(data.get("phone") || ""),
       message: String(data.get("message") || ""),
       website: String(data.get("website") || ""),
-      organizationalOnly: data.get("organizationalOnly") === "on",
     };
     const signature = JSON.stringify(payload);
     if (!attempt.current || attempt.current.payload !== signature) {
@@ -107,10 +106,9 @@ export default function Kontakt() {
                 <div className="hidden" aria-hidden="true">
                   <input name="website" tabIndex={-1} autoComplete="off" />
                 </div>
-                <label className="flex items-start gap-2 text-[13px] leading-[1.5] text-ink mt-3">
-                  <input type="checkbox" name="organizationalOnly" required className="mt-1" />
-                  <span>Ich habe den Hinweis gelesen und übermittle ausschließlich organisatorische Angaben, keine Gesundheitsdaten.</span>
-                </label>
+                <p className="mt-3 text-[13px] leading-[1.5] text-ink/70">
+                  Bitte ausschließlich organisatorische Angaben und keine Gesundheitsdaten übermitteln. Hinweise zur Datenverarbeitung finden Sie in der <a href="/datenschutz" className="underline">Datenschutzerklärung</a>.
+                </p>
                 <button type="submit" disabled={status === "sending" || status === "sent"}
                   className="mt-5 min-h-[48px] px-6 rounded-full inline-flex items-center justify-center text-[13px] font-extrabold tracking-[0.05em] bg-gold text-white border border-gold hover:bg-gold-600 transition-all disabled:opacity-70">
                   {status === "sending" ? "WIRD ÜBERMITTELT…" : status === "sent" ? "ÜBERMITTELT" : "NACHRICHT SENDEN"}
